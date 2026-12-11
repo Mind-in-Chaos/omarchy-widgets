@@ -1,4 +1,4 @@
-# LCD-Desk
+# LCD Clock-desk
 
 A retro LCD desk clock for Omalauncher, forked from Madmasx's
 [LCD Digital Clock](https://github.com/SimonSchubert/omarchy-widgets/tree/main/widgets/madmasx/lcd-clock)
